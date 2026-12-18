@@ -36,28 +36,6 @@ Shell       : /bin/zsh
 
 ---
 
-### `>_ $ ls -la ~/active_projects`
-
-<div align="center">
-
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**`cognitrail-mcp`**](https://github.com/xseone/cognitrail-mcp) | Local-first MCP server for AI coding agents: code-graph context, governed memory, 10 engineering roles, deterministic workflow gates, and evidence-based QA reports. | `MCP` `AI Agents` |
-| [**`next-digitalshop-app`**](https://github.com/xseone/next-digitalshop-app) | Modern digital storefront web application. | `TypeScript` `Next.js` `CSS` |
-
-</div>
-
-<div align="center">
-  <a href="https://github.com/xseone/cognitrail-mcp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xseone&repo=cognitrail-mcp&theme=matrix&bg_color=0D1117&border_color=00FF41&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="cognitrail-mcp" />
-  </a>
-  <a href="https://github.com/xseone/next-digitalshop-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xseone&repo=next-digitalshop-app&theme=matrix&bg_color=0D1117&border_color=00FF41&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="next-digitalshop-app" />
-  </a>
-</div>
-
----
-
 ### `>_ $ ./load_arsenal.sh --list`
 
 <div align="center">
@@ -80,8 +58,12 @@ Shell       : /bin/zsh
 ### `>_ $ tail -f /var/log/github_telemetry.log`
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=xseone&show_icons=true&theme=matrix&bg_color=0D1117&border_color=00FF41&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&hide_border=false" alt="xseone GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xseone&layout=compact&theme=matrix&bg_color=0D1117&border_color=00FF41&title_color=00FF41&text_color=C9D1D9&hide_border=false" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xseone&theme=github_dark" alt="xseone Profile Details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xseone&theme=github_dark" alt="xseone GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xseone&theme=github_dark" alt="Top Languages" />
 </div>
 
 <br/>
