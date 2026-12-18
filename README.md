@@ -22,18 +22,8 @@
 ### `>_ $ tail -f /var/log/github_telemetry.log`
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xseone&theme=github_dark" alt="xseone Profile Details" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xseone&theme=github_dark" alt="xseone GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xseone&theme=github_dark" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=xseone&background=0D1117&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E" alt="GitHub Streak" />
+  <img width="56%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xseone&theme=github_dark" alt="xseone Profile Details" />
+  <img width="42%" src="https://streak-stats.demolab.com?user=xseone&background=0D1117&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E" alt="GitHub Streak" />
 </div>
 
 ---
