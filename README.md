@@ -25,21 +25,3 @@
   <img width="56%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xseone&theme=github_dark" alt="xseone Profile Details" />
   <img width="42%" src="https://streak-stats.demolab.com?user=xseone&background=0D1117&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=00FF41&dates=8B949E" alt="GitHub Streak" />
 </div>
-
----
-
-### `>_ $ ./connect.sh`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-xseone-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/xseone)
-
-<br/>
-
-```text
-[xseone@github ~]$ echo "Connection established. Happy coding!"
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=90&section=footer" width="100%" alt="Footer" />
-
-</div>
