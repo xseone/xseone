@@ -19,42 +19,6 @@
 
 ---
 
-### `>_ $ cat /etc/xseone/profile.conf`
-
-```bash
-┌──(xseone@kali)-[~/profile]
-└─$ neofetch --stdout
-
-Alias       : 0xSeOne
-Handle      : @xseone
-Role        : Software Developer
-Location    : Indonesia (UTC+7)
-Mission     : Creating impactful digital experiences
-Focus       : AI Coding Agents • MCP Servers • Full-Stack TypeScript
-Shell       : /bin/zsh
-```
-
----
-
-### `>_ $ ./load_arsenal.sh --list`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,css,html,git,github,vscode,linux&theme=dark" alt="Tech Stack" />
-
-<br/><br/>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=00FF41)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00FF41)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=00FF41)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41)
-
-</div>
-
----
-
 ### `>_ $ tail -f /var/log/github_telemetry.log`
 
 <div align="center">
