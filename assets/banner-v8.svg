@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280" role="img" aria-label="0xSeOne Animated Hacker Stickman and Zsh Terminal">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="836" height="276" rx="14"/>
+    </clipPath>
+
+    <clipPath id="termClip">
+      <rect x="422" y="14" width="404" height="252" rx="12"/>
+    </clipPath>
+
+    <clipPath id="screenClip">
+      <rect x="248" y="106" width="128" height="76" rx="4"/>
+    </clipPath>
+
+    <style><![CDATA[
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+
+      /* Stickman Upper Body Lean */
+      @keyframes bodyLean {
+        0%, 10% { transform: rotate(4deg); }
+        25%, 52% { transform: rotate(8deg); }
+        62%, 82% { transform: rotate(-7deg); }
+        92%, 100% { transform: rotate(4deg); }
+      }
+
+      /* Head Nod and Sip Tilt */
+      @keyframes headMove {
+        0%, 10% { transform: translate(0px, 0px) rotate(0deg); }
+        18%, 32%, 46% { transform: translate(1px, 2px) rotate(4deg); }
+        25%, 39%, 52% { transform: translate(0px, 0px) rotate(-2deg); }
+        64%, 80% { transform: translate(-2px, -1px) rotate(-10deg); }
+        92%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      }
+
+      /* Fast Left Arm Typing */
+      @keyframes armLeftType {
+        0%, 100% { transform: rotate(0deg); }
+        12% { transform: rotate(-14deg); }
+        24% { transform: rotate(4deg); }
+        36% { transform: rotate(-12deg); }
+        48% { transform: rotate(2deg); }
+        60%, 84% { transform: rotate(10deg); }
+      }
+
+      /* Right Arm Typing vs Sipping */
+      @keyframes armRightAction {
+        0%, 54% { opacity: 1; }
+        56%, 86% { opacity: 0; }
+        88%, 100% { opacity: 1; }
+      }
+
+      @keyframes armRightType {
+        0%, 100% { transform: rotate(0deg); }
+        15% { transform: rotate(10deg); }
+        30% { transform: rotate(-12deg); }
+        45% { transform: rotate(8deg); }
+      }
+
+      @keyframes sipAction {
+        0%, 54% { opacity: 0; transform: translate(0px, 0px) rotate(0deg); }
+        56% { opacity: 1; transform: translate(0px, 0px) rotate(0deg); }
+        66%, 76% { opacity: 1; transform: translate(-178px, -62px) rotate(-22deg); }
+        85% { opacity: 1; transform: translate(0px, 0px) rotate(0deg); }
+        87%, 100% { opacity: 0; transform: translate(0px, 0px) rotate(0deg); }
+      }
+
+      @keyframes sipArmShow {
+        0%, 54% { opacity: 0; }
+        56%, 86% { opacity: 1; }
+        88%, 100% { opacity: 0; }
+      }
+
+      @keyframes deskMugShow {
+        0%, 54% { opacity: 1; }
+        56%, 86% { opacity: 0; }
+        88%, 100% { opacity: 1; }
+      }
+
+      /* Foot Tap */
+      @keyframes footTap {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-16deg); }
+        50% { transform: rotate(0deg); }
+        75% { transform: rotate(-12deg); }
+      }
+
+      /* Visor Pulse */
+      @keyframes visorPulse {
+        0%, 100% { opacity: 0.9; filter: drop-shadow(0 0 4px #00FF41); }
+        50% { opacity: 1; filter: drop-shadow(0 0 10px #00FF41); }
+      }
+
+      /* Monitor Scrolling Code */
+      @keyframes codeScroll {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-48px); }
+      }
+
+      /* Monitor Progress Bar */
+      @keyframes progressFill {
+        0% { transform: scaleX(0.1); }
+        50% { transform: scaleX(1); }
+        55%, 100% { transform: scaleX(1); }
+      }
+
+      @keyframes statusFlash {
+        0%, 48% { opacity: 0; }
+        52%, 82% { opacity: 1; }
+        88%, 100% { opacity: 0; }
+      }
+
+      /* Keystroke Sparks */
+      @keyframes spark1 {
+        0%, 55%, 100% { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+        10% { opacity: 0.95; }
+        40% { transform: translate(-8px, -28px) scale(1.1); opacity: 0; }
+      }
+      @keyframes spark2 {
+        0%, 55%, 100% { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+        22% { opacity: 0.9; }
+        50% { transform: translate(10px, -32px) scale(1.05); opacity: 0; }
+      }
+      @keyframes spark3 {
+        0%, 55%, 100% { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+        32% { opacity: 0.85; }
+        54% { transform: translate(2px, -26px) scale(1); opacity: 0; }
+      }
+
+      /* Coffee Steam */
+      @keyframes steamRise1 {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0; }
+        30% { opacity: 0.7; }
+        100% { transform: translateY(-22px) translateX(4px); opacity: 0; }
+      }
+      @keyframes steamRise2 {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0; }
+        30% { opacity: 0.5; }
+        100% { transform: translateY(-26px) translateX(-4px); opacity: 0; }
+      }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      /* 2-Command Live Zsh Session (14s loop) */
+      @keyframes prompt1Fade { 0%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes cmdType1 {
+        0%, 3% { clip-path: inset(0 100% 0 0); opacity: 1; }
+        13%, 93% { clip-path: inset(0 0% 0 0); opacity: 1; }
+        97%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+      }
+      @keyframes p1o1 { 0%, 15% { opacity: 0; } 17%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes p1o2 { 0%, 18% { opacity: 0; } 20%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes p1o3 { 0%, 21% { opacity: 0; } 23%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes p1o4 { 0%, 24% { opacity: 0; } 26%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes prompt2Show { 0%, 28% { opacity: 0; } 30%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes cmdType2 {
+        0%, 32% { clip-path: inset(0 100% 0 0); opacity: 1; }
+        43%, 93% { clip-path: inset(0 0% 0 0); opacity: 1; }
+        97%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+      }
+      @keyframes p2o1 { 0%, 45% { opacity: 0; } 47%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes p2o2 { 0%, 48% { opacity: 0; } 50%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes p2o3 { 0%, 51% { opacity: 0; } 53%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+      @keyframes prompt3Show { 0%, 56% { opacity: 0; } 58%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
+
+      .upper-body {
+        transform-origin: 126px 188px;
+        animation: bodyLean 10s ease-in-out infinite;
+      }
+      .head-group {
+        transform-origin: 140px 132px;
+        animation: headMove 10s ease-in-out infinite;
+      }
+      .arm-left {
+        transform-origin: 138px 148px;
+        animation: armLeftType 0.55s ease-in-out infinite;
+      }
+      .arm-right-wrap {
+        animation: armRightAction 10s linear infinite;
+      }
+      .arm-right {
+        transform-origin: 142px 150px;
+        animation: armRightType 0.42s ease-in-out infinite;
+      }
+      .sip-arm {
+        animation: sipArmShow 10s linear infinite;
+      }
+      .sip-mug {
+        transform-origin: 355px 188px;
+        animation: sipAction 10s ease-in-out infinite;
+      }
+      .desk-mug {
+        animation: deskMugShow 10s linear infinite;
+      }
+      .foot {
+        transform-origin: 168px 238px;
+        animation: footTap 0.9s ease-in-out infinite;
+      }
+
+      .visor { animation: visorPulse 2s ease-in-out infinite; }
+      .code-lines { animation: codeScroll 3.2s linear infinite; }
+      .prog-bar {
+        transform-origin: 256px 173px;
+        animation: progressFill 10s ease-out infinite;
+      }
+      .ok-badge { animation: statusFlash 10s ease-in-out infinite; }
+      .spark-1 { animation: spark1 2.2s ease-out infinite; }
+      .spark-2 { animation: spark2 2.2s ease-out infinite 0.5s; }
+      .spark-3 { animation: spark3 2.2s ease-out infinite 1.0s; }
+
+      .steam1 { animation: steamRise1 2.2s ease-out infinite; }
+      .steam2 { animation: steamRise2 2.2s ease-out infinite 1.0s; }
+      .cursor { animation: blink 0.9s step-end infinite; }
+
+      .zsh-p1 { animation: prompt1Fade 14s linear infinite; }
+      .zsh-cmd1 { animation: cmdType1 14s steps(17, end) infinite; }
+      .zsh-p1o1 { animation: p1o1 14s linear infinite; }
+      .zsh-p1o2 { animation: p1o2 14s linear infinite; }
+      .zsh-p1o3 { animation: p1o3 14s linear infinite; }
+      .zsh-p1o4 { animation: p1o4 14s linear infinite; }
+      .zsh-p2 { animation: prompt2Show 14s linear infinite; }
+      .zsh-cmd2 { animation: cmdType2 14s steps(19, end) infinite; }
+      .zsh-p2o1 { animation: p2o1 14s linear infinite; }
+      .zsh-p2o2 { animation: p2o2 14s linear infinite; }
+      .zsh-p2o3 { animation: p2o3 14s linear infinite; }
+      .zsh-p3 { animation: prompt3Show 14s linear infinite; }
+    ]]></style>
+  </defs>
+
+  <!-- Outer Clean Dark Canvas -->
+  <rect x="2" y="2" width="836" height="276" rx="14" fill="url(#bgGrad)"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- LEFT SIDE: Open Stickman Hacker Scene (Outside Terminal Frame) -->
+    <ellipse cx="255" cy="155" rx="145" ry="92" fill="url(#ambientGlow)"/>
+
+    <!-- Desk & Floor -->
+    <line x1="38" y1="242" x2="395" y2="242" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
+    <rect x="165" y="196" width="225" height="7" rx="3" fill="#21262D" stroke="#00FF41" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="182" y1="203" x2="182" y2="242" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="372" y1="203" x2="372" y2="242" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Chair -->
+    <path d="M 86 130 Q 82 168 90 198 L 144 198" fill="none" stroke="#30363D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="116" y1="198" x2="116" y2="240" stroke="#30363D" stroke-width="4"/>
+    <line x1="94" y1="240" x2="138" y2="240" stroke="#30363D" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stickman Legs & Tapping Foot -->
+    <path d="M 126 188 L 162 192 L 168 238" fill="none" stroke="#E6EDF3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line class="foot" x1="168" y1="238" x2="182" y2="238" stroke="#00FF41" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Animated Upper Body -->
+    <g class="upper-body">
+      <path d="M 126 188 Q 130 160 140 135" fill="none" stroke="#E6EDF3" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 127 144 Q 138 140 148 146" fill="none" stroke="#00FF41" stroke-width="3" stroke-linecap="round"/>
+
+      <g class="head-group">
+        <circle cx="142" cy="116" r="17" fill="#0D1117" stroke="#E6EDF3" stroke-width="4"/>
+        <path d="M 124 122 Q 121 95 145 95 Q 159 95 161 110" fill="none" stroke="#00FF41" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round"/>
+        <rect class="visor" x="142" y="109" width="18" height="6.5" rx="2.5" fill="#00FF41"/>
+      </g>
+
+      <g class="arm-left">
+        <path d="M 138 148 L 164 174 L 198 188" fill="none" stroke="#C9D1D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="200" cy="188" r="3" fill="#00FF41"/>
+      </g>
+
+      <g class="arm-right-wrap">
+        <g class="arm-right">
+          <path d="M 142 150 L 172 172 L 210 187" fill="none" stroke="#E6EDF3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="212" cy="187" r="3" fill="#00FF41"/>
+        </g>
+      </g>
+
+      <path class="sip-arm" d="M 142 150 L 165 156 L 168 134" fill="none" stroke="#E6EDF3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Keyboard + Keystroke Sparks -->
+    <polygon points="194,195 238,195 232,190 198,190" fill="#161B22" stroke="#00FF41" stroke-width="1.2"/>
+    <g class="mono" font-size="10" font-weight="700" fill="#00FF41">
+      <text class="spark-1" x="204" y="182">0x</text>
+      <text class="spark-2" x="218" y="180">{}</text>
+      <text class="spark-3" x="210" y="178">1</text>
+    </g>
+
+    <!-- Monitor -->
+    <path d="M 312 186 L 312 196 M 294 196 L 330 196" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="242" y="100" width="140" height="88" rx="7" fill="#0B0F14" stroke="#00FF41" stroke-width="2"/>
+    <rect x="248" y="106" width="128" height="76" rx="4" fill="url(#screenGlow)"/>
+
+    <g clip-path="url(#screenClip)">
+      <g class="code-lines">
+        <rect x="256" y="112" width="46" height="4" rx="2" fill="#00FF41" fill-opacity="0.85"/>
+        <rect x="308" y="112" width="28" height="4" rx="2" fill="#39D353" fill-opacity="0.6"/>
+        <rect x="264" y="124" width="62" height="4" rx="2" fill="#00FF41" fill-opacity="0.65"/>
+        <rect x="332" y="124" width="24" height="4" rx="2" fill="#58A6FF" fill-opacity="0.7"/>
+        <rect x="264" y="136" width="38" height="4" rx="2" fill="#00FF41" fill-opacity="0.9"/>
+        <rect x="308" y="136" width="48" height="4" rx="2" fill="#26A641" fill-opacity="0.75"/>
+        <rect x="256" y="148" width="76" height="4" rx="2" fill="#00FF41" fill-opacity="0.55"/>
+        <rect x="264" y="160" width="54" height="4" rx="2" fill="#39D353" fill-opacity="0.85"/>
+        <rect x="256" y="172" width="46" height="4" rx="2" fill="#00FF41" fill-opacity="0.85"/>
+        <rect x="308" y="172" width="36" height="4" rx="2" fill="#39D353" fill-opacity="0.6"/>
+        <rect x="264" y="184" width="68" height="4" rx="2" fill="#00FF41" fill-opacity="0.7"/>
+        <rect x="256" y="196" width="50" height="4" rx="2" fill="#26A641" fill-opacity="0.8"/>
+      </g>
+
+      <rect x="248" y="166" width="128" height="16" fill="#0B0F14" fill-opacity="0.9"/>
+      <rect x="256" y="172" width="72" height="4" rx="2" fill="#21262D"/>
+      <rect class="prog-bar" x="256" y="172" width="72" height="4" rx="2" fill="#00FF41"/>
+      <text class="ok-badge mono" x="334" y="177" font-size="8.5" font-weight="700" fill="#00FF41">200 OK</text>
+    </g>
+
+    <!-- Coffee Mug on Desk -->
+    <g class="desk-mug">
+      <rect x="348" y="181" width="14" height="15" rx="2" fill="#21262D" stroke="#00FF41" stroke-opacity="0.75" stroke-width="1.2"/>
+      <path d="M 362 184 Q 368 184 368 189 Q 368 193 362 193" fill="none" stroke="#00FF41" stroke-opacity="0.75" stroke-width="1.2"/>
+      <path class="steam1" d="M 352 178 Q 350 172 354 167" fill="none" stroke="#00FF41" stroke-width="1.4" stroke-linecap="round"/>
+      <path class="steam2" d="M 358 178 Q 360 172 356 167" fill="none" stroke="#8B949E" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Coffee Mug Sipping -->
+    <g class="sip-mug">
+      <rect x="348" y="181" width="14" height="15" rx="2" fill="#21262D" stroke="#00FF41" stroke-width="1.3"/>
+      <path d="M 362 184 Q 368 184 368 189 Q 368 193 362 193" fill="none" stroke="#00FF41" stroke-width="1.3"/>
+    </g>
+
+    <!-- RIGHT SIDE: Dedicated Zsh Terminal Window -->
+    <rect x="422" y="14" width="404" height="252" rx="12" fill="#0B0F14" stroke="#30363D" stroke-width="1.2"/>
+    <g clip-path="url(#termClip)">
+      <!-- Terminal Title Bar -->
+      <rect x="422" y="14" width="404" height="28" fill="#161B22"/>
+      <line x1="422" y1="42" x2="826" y2="42" stroke="#30363D" stroke-width="1"/>
+      <circle cx="438" cy="28" r="5" fill="#FF5F56"/>
+      <circle cx="454" cy="28" r="5" fill="#FFBD2E"/>
+      <circle cx="470" cy="28" r="5" fill="#27C93F"/>
+      <text x="632" y="32" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">xseone@kali:~/workspace — zsh</text>
+
+      <!-- Live Kali Zsh Session -->
+      <g class="mono" font-size="11">
+        <!-- Command 1: cat ./profile.md -->
+        <g class="zsh-p1">
+          <text x="438" y="62" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
+          <text x="438" y="76" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan></text>
+        </g>
+        <text class="zsh-cmd1" x="464" y="76" fill="#E6EDF3">cat ./profile.md</text>
+
+        <!-- Output 1 -->
+        <text class="zsh-p1o1" x="438" y="96" fill="#FFFFFF" font-size="13" font-weight="700"># 0xSeOne <tspan fill="#00FF41" font-size="11" font-weight="600">(@xseone)</tspan></text>
+        <text class="zsh-p1o2" x="438" y="112" fill="#8B949E">Role     : <tspan fill="#E6EDF3">Software Developer</tspan></text>
+        <text class="zsh-p1o3" x="438" y="126" fill="#8B949E">Location : <tspan fill="#E6EDF3">Indonesia (UTC+7)</tspan></text>
+        <text class="zsh-p1o4" x="438" y="140" fill="#8B949E">Mission  : <tspan fill="#00FF41">Impactful digital experiences</tspan></text>
+
+        <!-- Command 2: cat ./techstack.md -->
+        <g class="zsh-p2">
+          <text x="438" y="162" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
+          <text x="438" y="176" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan></text>
+        </g>
+        <text class="zsh-cmd2" x="464" y="176" fill="#E6EDF3">cat ./techstack.md</text>
+
+        <!-- Output 2 -->
+        <text class="zsh-p2o1" x="438" y="196" font-size="10.5" fill="#8B949E">Langs : <tspan fill="#58A6FF">Python • Rust • TS/JS • PHP • HTML • MQL4/5 …</tspan></text>
+        <text class="zsh-p2o2" x="438" y="210" font-size="10.5" fill="#8B949E">Stack : <tspan fill="#E6EDF3">Next.js • React • Node • Laravel • MCP …</tspan></text>
+        <text class="zsh-p2o3" x="438" y="224" font-size="10.5" fill="#8B949E">Tools : <tspan fill="#E6EDF3">Linux • Docker • Git • MetaTrader • AI Agents</tspan></text>
+
+        <!-- Prompt 3 (Idle with blinking cursor) -->
+        <g class="zsh-p3">
+          <text x="438" y="244" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
+          <text x="438" y="258" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan><tspan class="cursor" fill="#00FF41"> ▌</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
