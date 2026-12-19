@@ -74,40 +74,24 @@
         100% { transform: translateY(-26px) translateX(-4px); opacity: 0; }
       }
 
-      /* Zsh Terminal Sequence (10s loop) */
+      /* Zsh Terminal Sequence (11s loop) */
       @keyframes cmdType1 {
         0%, 4% { clip-path: inset(0 100% 0 0); opacity: 1; }
-        20%, 92% { clip-path: inset(0 0% 0 0); opacity: 1; }
+        18%, 92% { clip-path: inset(0 0% 0 0); opacity: 1; }
         96%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
       }
 
-      @keyframes outLine1 {
-        0%, 23% { opacity: 0; }
-        25%, 92% { opacity: 1; }
-        96%, 100% { opacity: 0; }
-      }
-
-      @keyframes outLine2 {
-        0%, 26% { opacity: 0; }
-        28%, 92% { opacity: 1; }
-        96%, 100% { opacity: 0; }
-      }
-
-      @keyframes outLine3 {
-        0%, 29% { opacity: 0; }
-        31%, 92% { opacity: 1; }
-        96%, 100% { opacity: 0; }
-      }
-
-      @keyframes outLine4 {
-        0%, 32% { opacity: 0; }
-        34%, 92% { opacity: 1; }
-        96%, 100% { opacity: 0; }
-      }
+      @keyframes outLine1 { 0%, 20% { opacity: 0; } 22%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine2 { 0%, 23% { opacity: 0; } 25%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine3 { 0%, 26% { opacity: 0; } 28%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine4 { 0%, 29% { opacity: 0; } 31%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine5 { 0%, 32% { opacity: 0; } 34%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine6 { 0%, 35% { opacity: 0; } 37%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+      @keyframes outLine7 { 0%, 38% { opacity: 0; } 40%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
 
       @keyframes prompt2Show {
-        0%, 37% { opacity: 0; }
-        39%, 92% { opacity: 1; }
+        0%, 43% { opacity: 0; }
+        45%, 92% { opacity: 1; }
         96%, 100% { opacity: 0; }
       }
 
@@ -137,13 +121,16 @@
       .steam1 { animation: steamRise1 2.4s ease-out infinite; }
       .steam2 { animation: steamRise2 2.4s ease-out infinite 1.1s; }
 
-      .zsh-p1 { animation: prompt1Fade 10s linear infinite; }
-      .zsh-cmd1 { animation: cmdType1 10s steps(17, end) infinite; }
-      .zsh-o1 { animation: outLine1 10s linear infinite; }
-      .zsh-o2 { animation: outLine2 10s linear infinite; }
-      .zsh-o3 { animation: outLine3 10s linear infinite; }
-      .zsh-o4 { animation: outLine4 10s linear infinite; }
-      .zsh-p2 { animation: prompt2Show 10s linear infinite; }
+      .zsh-p1 { animation: prompt1Fade 11s linear infinite; }
+      .zsh-cmd1 { animation: cmdType1 11s steps(17, end) infinite; }
+      .zsh-o1 { animation: outLine1 11s linear infinite; }
+      .zsh-o2 { animation: outLine2 11s linear infinite; }
+      .zsh-o3 { animation: outLine3 11s linear infinite; }
+      .zsh-o4 { animation: outLine4 11s linear infinite; }
+      .zsh-o5 { animation: outLine5 11s linear infinite; }
+      .zsh-o6 { animation: outLine6 11s linear infinite; }
+      .zsh-o7 { animation: outLine7 11s linear infinite; }
+      .zsh-p2 { animation: prompt2Show 11s linear infinite; }
     </style>
   </defs>
 
@@ -236,26 +223,29 @@
     </g>
 
     <!-- Right-Side Live Kali Zsh Terminal Pane -->
-    <g class="mono" font-size="12.5">
+    <g class="mono" font-size="12">
       <!-- Prompt 1 -->
       <g class="zsh-p1">
-        <text x="448" y="64" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
-        <text x="448" y="82" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan></text>
+        <text x="448" y="56" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
+        <text x="448" y="72" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan></text>
       </g>
 
       <!-- Typed Command: cat ./profile.md -->
-      <text class="zsh-cmd1" x="478" y="82" fill="#E6EDF3">cat ./profile.md</text>
+      <text class="zsh-cmd1" x="476" y="72" fill="#E6EDF3">cat ./profile.md</text>
 
       <!-- Output of cat ./profile.md -->
-      <text class="zsh-o1" x="448" y="114" fill="#FFFFFF" font-size="15" font-weight="700"># 0xSeOne <tspan fill="#00FF41" font-size="12.5" font-weight="600">(@xseone)</tspan></text>
-      <text class="zsh-o2" x="448" y="138" fill="#8B949E">Role     : <tspan fill="#E6EDF3">Software Developer</tspan></text>
-      <text class="zsh-o3" x="448" y="158" fill="#8B949E">Location : <tspan fill="#E6EDF3">Indonesia (UTC+7)</tspan></text>
-      <text class="zsh-o4" x="448" y="178" fill="#8B949E">Mission  : <tspan fill="#00FF41">Impactful digital experiences</tspan></text>
+      <text class="zsh-o1" x="448" y="98" fill="#FFFFFF" font-size="14" font-weight="700"># 0xSeOne <tspan fill="#00FF41" font-size="12" font-weight="600">(@xseone)</tspan></text>
+      <text class="zsh-o2" x="448" y="118" fill="#8B949E">Role     : <tspan fill="#E6EDF3">Software Developer</tspan></text>
+      <text class="zsh-o3" x="448" y="135" fill="#8B949E">Location : <tspan fill="#E6EDF3">Indonesia (UTC+7)</tspan></text>
+      <text class="zsh-o4" x="448" y="152" fill="#8B949E">Langs    : <tspan fill="#58A6FF">TypeScript • JavaScript • CSS</tspan></text>
+      <text class="zsh-o5" x="448" y="169" fill="#8B949E">Stack    : <tspan fill="#E6EDF3">Next.js • React • Node.js • MCP</tspan></text>
+      <text class="zsh-o6" x="448" y="186" fill="#8B949E">Tools    : <tspan fill="#E6EDF3">Linux • Zsh • Git • AI Agents</tspan></text>
+      <text class="zsh-o7" x="448" y="203" fill="#8B949E">Mission  : <tspan fill="#00FF41">Impactful digital experiences</tspan></text>
 
       <!-- Prompt 2 (Ready for next command with blinking cursor) -->
       <g class="zsh-p2">
-        <text x="448" y="216" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
-        <text x="448" y="234" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan><tspan class="cursor" fill="#00FF41"> ▌</tspan></text>
+        <text x="448" y="230" fill="#00FF41">┌──(<tspan fill="#58A6FF" font-weight="700">xseone㉿kali</tspan>)-[<tspan fill="#E6EDF3" font-weight="700">~/workspace</tspan>]</text>
+        <text x="448" y="246" fill="#00FF41">└─<tspan fill="#58A6FF" font-weight="700">$</tspan><tspan class="cursor" fill="#00FF41"> ▌</tspan></text>
       </g>
     </g>
   </g>
