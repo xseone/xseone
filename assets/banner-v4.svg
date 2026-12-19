@@ -262,9 +262,9 @@
       <text class="zsh-cmd2" x="475" y="173" fill="#E6EDF3">cat ./techstack.md</text>
 
       <!-- Output 2 -->
-      <text class="zsh-p2o1" x="448" y="194" fill="#8B949E">Langs    : <tspan fill="#58A6FF">TypeScript • JavaScript • CSS</tspan></text>
-      <text class="zsh-p2o2" x="448" y="209" fill="#8B949E">Stack    : <tspan fill="#E6EDF3">Next.js • React • Node.js • MCP</tspan></text>
-      <text class="zsh-p2o3" x="448" y="224" fill="#8B949E">Tools    : <tspan fill="#E6EDF3">Linux • Zsh • Git • AI Agents</tspan></text>
+      <text class="zsh-p2o1" x="448" y="194" font-size="11" fill="#8B949E">Langs : <tspan fill="#58A6FF">Python • Rust • TS/JS • PHP • HTML • MQL4/5 …</tspan></text>
+      <text class="zsh-p2o2" x="448" y="209" font-size="11" fill="#8B949E">Stack : <tspan fill="#E6EDF3">Next.js • React • Node • Laravel • MCP …</tspan></text>
+      <text class="zsh-p2o3" x="448" y="224" font-size="11" fill="#8B949E">Tools : <tspan fill="#E6EDF3">Linux • Docker • Git • MetaTrader • AI Agents</tspan></text>
 
       <!-- Prompt 3 (Idle with blinking cursor) -->
       <g class="zsh-p3">
