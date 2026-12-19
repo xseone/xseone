@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280" role="img" aria-label="0xSeOne Hacker Stickman Animation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="836" height="276" rx="14"/>
+    </clipPath>
+
+    <clipPath id="screenClip">
+      <rect x="258" y="106" width="128" height="76" rx="4"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+
+      @keyframes rainFall1 {
+        0% { transform: translateY(-120px); opacity: 0; }
+        15% { opacity: 0.35; }
+        85% { opacity: 0.35; }
+        100% { transform: translateY(290px); opacity: 0; }
+      }
+
+      @keyframes rainFall2 {
+        0% { transform: translateY(-160px); opacity: 0; }
+        20% { opacity: 0.25; }
+        80% { opacity: 0.25; }
+        100% { transform: translateY(290px); opacity: 0; }
+      }
+
+      @keyframes headBob {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(1px, 2px) rotate(2deg); }
+      }
+
+      @keyframes armLeftType {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-10deg); }
+        50% { transform: rotate(4deg); }
+        75% { transform: rotate(-7deg); }
+      }
+
+      @keyframes armRightType {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(8deg); }
+        50% { transform: rotate(-9deg); }
+        75% { transform: rotate(5deg); }
+      }
+
+      @keyframes visorPulse {
+        0%, 100% { opacity: 0.9; filter: drop-shadow(0 0 4px #00FF41); }
+        50% { opacity: 1; filter: drop-shadow(0 0 9px #00FF41); }
+      }
+
+      @keyframes codeScroll {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-48px); }
+      }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      @keyframes steamRise1 {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0; }
+        30% { opacity: 0.65; }
+        100% { transform: translateY(-22px) translateX(4px); opacity: 0; }
+      }
+
+      @keyframes steamRise2 {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0; }
+        30% { opacity: 0.5; }
+        100% { transform: translateY(-26px) translateX(-4px); opacity: 0; }
+      }
+
+      @keyframes scanline {
+        0% { transform: translateY(36px); }
+        100% { transform: translateY(276px); }
+      }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      .rain1 { animation: rainFall1 5.5s linear infinite; }
+      .rain2 { animation: rainFall2 7.2s linear infinite; }
+      .rain3 { animation: rainFall1 6.3s linear infinite 1.8s; }
+      .rain4 { animation: rainFall2 8.0s linear infinite 3.1s; }
+      .rain5 { animation: rainFall1 5.8s linear infinite 2.4s; }
+
+      .head-group {
+        transform-origin: 145px 118px;
+        animation: headBob 1.8s ease-in-out infinite;
+      }
+
+      .arm-left {
+        transform-origin: 152px 150px;
+        animation: armLeftType 0.45s ease-in-out infinite;
+      }
+
+      .arm-right {
+        transform-origin: 156px 152px;
+        animation: armRightType 0.38s ease-in-out infinite;
+      }
+
+      .visor { animation: visorPulse 2.2s ease-in-out infinite; }
+      .code-lines { animation: codeScroll 3.6s linear infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      .steam1 { animation: steamRise1 2.4s ease-out infinite; }
+      .steam2 { animation: steamRise2 2.4s ease-out infinite 1.1s; }
+      .scan { animation: scanline 6s linear infinite; }
+      .dot-live { animation: pulseDot 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Terminal Card -->
+  <rect x="2" y="2" width="836" height="276" rx="14" fill="url(#bgGrad)" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Subtle Matrix Binary Rain Background -->
+    <g class="mono" font-size="12" fill="#00FF41">
+      <g class="rain1">
+        <text x="38" y="40">1</text><text x="38" y="58">0</text><text x="38" y="76">1</text><text x="38" y="94">1</text><text x="38" y="112">0</text>
+      </g>
+      <g class="rain2">
+        <text x="95" y="20">0</text><text x="95" y="38">1</text><text x="95" y="56">0</text><text x="95" y="74">1</text><text x="95" y="92">1</text>
+      </g>
+      <g class="rain3">
+        <text x="415" y="30">0</text><text x="415" y="48">1</text><text x="415" y="66">1</text><text x="415" y="84">0</text><text x="415" y="102">1</text>
+      </g>
+      <g class="rain4">
+        <text x="610" y="15">1</text><text x="610" y="33">0</text><text x="610" y="51">0</text><text x="610" y="69">1</text><text x="610" y="87">0</text>
+      </g>
+      <g class="rain5">
+        <text x="775" y="25">1</text><text x="775" y="43">1</text><text x="775" y="61">0</text><text x="775" y="79">1</text><text x="775" y="97">0</text>
+      </g>
+    </g>
+
+    <!-- Subtle Scanline -->
+    <rect class="scan" x="2" y="0" width="836" height="2" fill="#00FF41" fill-opacity="0.08"/>
+
+    <!-- Terminal Top Bar -->
+    <rect x="2" y="2" width="836" height="32" fill="#161B22"/>
+    <line x1="2" y1="34" x2="838" y2="34" stroke="#30363D" stroke-width="1"/>
+    <circle cx="24" cy="18" r="5.5" fill="#FF5F56"/>
+    <circle cx="42" cy="18" r="5.5" fill="#FFBD2E"/>
+    <circle cx="60" cy="18" r="5.5" fill="#27C93F"/>
+    <text x="420" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">xseone@kali:~/workspace — zsh</text>
+
+    <!-- Ambient Screen Glow -->
+    <ellipse cx="265" cy="155" rx="150" ry="95" fill="url(#ambientGlow)"/>
+
+    <!-- Desk & Floor -->
+    <line x1="48" y1="242" x2="415" y2="242" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
+    <!-- Desk Top -->
+    <rect x="175" y="196" width="230" height="7" rx="3" fill="#21262D" stroke="#00FF41" stroke-opacity="0.4" stroke-width="1"/>
+    <!-- Desk Legs -->
+    <line x1="192" y1="203" x2="192" y2="242" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="386" y1="203" x2="386" y2="242" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Gaming / Hacker Chair -->
+    <path d="M 96 130 Q 92 168 100 198 L 154 198" fill="none" stroke="#30363D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="126" y1="198" x2="126" y2="240" stroke="#30363D" stroke-width="4"/>
+    <line x1="104" y1="240" x2="148" y2="240" stroke="#30363D" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stickman Hacker -->
+    <!-- Legs -->
+    <path d="M 136 188 L 172 192 L 178 238" fill="none" stroke="#E6EDF3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="178" y1="238" x2="190" y2="238" stroke="#00FF41" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Torso -->
+    <path d="M 136 188 Q 142 160 152 135" fill="none" stroke="#E6EDF3" stroke-width="5" stroke-linecap="round"/>
+    <!-- Hoodie Collar Accent -->
+    <path d="M 139 144 Q 150 140 160 146" fill="none" stroke="#00FF41" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Stickman Head + Cyber Visor -->
+    <g class="head-group">
+      <!-- Head -->
+      <circle cx="155" cy="116" r="17" fill="#0D1117" stroke="#E6EDF3" stroke-width="4"/>
+      <!-- Hacker Hood Silhouette -->
+      <path d="M 137 122 Q 134 95 158 95 Q 172 95 174 110" fill="none" stroke="#00FF41" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Glowing AR Visor -->
+      <rect class="visor" x="155" y="109" width="18" height="6.5" rx="2.5" fill="#00FF41"/>
+    </g>
+
+    <!-- Typing Arms -->
+    <g class="arm-left">
+      <path d="M 152 148 L 178 175 L 210 188" fill="none" stroke="#C9D1D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="212" cy="188" r="3" fill="#00FF41"/>
+    </g>
+    <g class="arm-right">
+      <path d="M 154 150 L 186 172 L 222 187" fill="none" stroke="#E6EDF3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="224" cy="187" r="3" fill="#00FF41"/>
+    </g>
+
+    <!-- Keyboard -->
+    <polygon points="204,195 248,195 242,190 208,190" fill="#161B22" stroke="#00FF41" stroke-width="1.2"/>
+
+    <!-- Monitor Stand -->
+    <path d="M 322 186 L 322 196 M 304 196 L 340 196" stroke="#30363D" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Monitor Frame -->
+    <rect x="252" y="100" width="140" height="88" rx="7" fill="#0B0F14" stroke="#00FF41" stroke-width="2"/>
+    <rect x="258" y="106" width="128" height="76" rx="4" fill="url(#screenGlow)"/>
+
+    <!-- Scrolling Code Inside Monitor -->
+    <g clip-path="url(#screenClip)">
+      <g class="code-lines">
+        <rect x="266" y="114" width="46" height="4" rx="2" fill="#00FF41" fill-opacity="0.85"/>
+        <rect x="318" y="114" width="28" height="4" rx="2" fill="#39D353" fill-opacity="0.6"/>
+
+        <rect x="274" y="126" width="62" height="4" rx="2" fill="#00FF41" fill-opacity="0.65"/>
+        <rect x="342" y="126" width="24" height="4" rx="2" fill="#58A6FF" fill-opacity="0.7"/>
+
+        <rect x="274" y="138" width="38" height="4" rx="2" fill="#00FF41" fill-opacity="0.9"/>
+        <rect x="318" y="138" width="48" height="4" rx="2" fill="#26A641" fill-opacity="0.75"/>
+
+        <rect x="266" y="150" width="76" height="4" rx="2" fill="#00FF41" fill-opacity="0.55"/>
+
+        <rect x="274" y="162" width="54" height="4" rx="2" fill="#39D353" fill-opacity="0.85"/>
+        <rect x="334" y="162" width="22" height="4" rx="2" fill="#00FF41" fill-opacity="0.5"/>
+
+        <rect x="266" y="174" width="46" height="4" rx="2" fill="#00FF41" fill-opacity="0.85"/>
+        <rect x="318" y="174" width="36" height="4" rx="2" fill="#39D353" fill-opacity="0.6"/>
+
+        <rect x="274" y="186" width="68" height="4" rx="2" fill="#00FF41" fill-opacity="0.7"/>
+        <rect x="266" y="198" width="50" height="4" rx="2" fill="#26A641" fill-opacity="0.8"/>
+        <rect x="274" y="210" width="80" height="4" rx="2" fill="#00FF41" fill-opacity="0.6"/>
+      </g>
+    </g>
+
+    <!-- Coffee Mug + Steam -->
+    <g>
+      <rect x="358" y="181" width="14" height="15" rx="2" fill="#21262D" stroke="#00FF41" stroke-opacity="0.7" stroke-width="1.2"/>
+      <path d="M 372 184 Q 378 184 378 189 Q 378 193 372 193" fill="none" stroke="#00FF41" stroke-opacity="0.7" stroke-width="1.2"/>
+      <path class="steam1" d="M 362 178 Q 360 172 364 167" fill="none" stroke="#00FF41" stroke-width="1.4" stroke-linecap="round"/>
+      <path class="steam2" d="M 368 178 Q 370 172 366 167" fill="none" stroke="#8B949E" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right-Side Terminal Identity Panel -->
+    <g class="mono">
+      <!-- Live indicator -->
+      <circle class="dot-live" cx="468" cy="86" r="4.5" fill="#00FF41"/>
+      <text x="481" y="90" font-size="11.5" font-weight="700" fill="#00FF41" letter-spacing="1.5">SYSTEM // ONLINE</text>
+
+      <!-- Handle / Name -->
+      <text x="464" y="128" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="1">0xSeOne</text>
+      <text x="642" y="128" font-size="16" font-weight="700" fill="#00FF41">@xseone</text>
+
+      <!-- Divider -->
+      <line x1="464" y1="144" x2="788" y2="144" stroke="#30363D" stroke-width="1"/>
+
+      <!-- Terminal Prompt Lines -->
+      <text x="464" y="170" font-size="14" fill="#00FF41">&gt;_</text>
+      <text x="488" y="170" font-size="14" fill="#C9D1D9">Software Developer</text>
+
+      <text x="464" y="195" font-size="13" fill="#8B949E">$ echo "Building impactful digital experiences"</text>
+
+      <!-- Active Prompt with Blinking Cursor -->
+      <text x="464" y="224" font-size="13.5" fill="#00FF41">root@xseone:~# ./init.sh</text>
+      <rect class="cursor" x="662" y="212" width="8" height="15" fill="#00FF41"/>
+    </g>
+  </g>
+</svg>

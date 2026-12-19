@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Hacker Typing Banner -->
+<!-- Animated Hacker Stickman Banner -->
 <a href="https://github.com/xseone">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&height=65&lines=root%40xseone%3A~%23+.%2Fwhoami.sh;0xSeOne+%2F%2F+Software+Developer;Building+Impactful+Digital+Experiences..." alt="Typing SVG" />
+  <img src="./assets/hacker-stickman.svg" width="100%" alt="0xSeOne Hacker Stickman Animation" />
 </a>
 
 <br/>
