@@ -152,7 +152,7 @@
   </defs>
 
   <!-- Main Terminal Card -->
-  <rect x="2" y="2" width="836" height="276" rx="14" fill="url(#bgGrad)" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="2" y="2" width="836" height="276" rx="14" fill="url(#bgGrad)"/>
 
   <g clip-path="url(#cardClip)">
     <!-- Terminal Top Bar -->
