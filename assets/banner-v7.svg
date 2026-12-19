@@ -23,12 +23,12 @@
       <rect x="258" y="106" width="128" height="76" rx="4"/>
     </clipPath>
 
-    <style>
+    <style><![CDATA[
       .mono {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       }
 
-      /* Stickman Upper Body Lean (10s cycle: intense coding -> lean back & sip -> lean back in) */
+      /* Stickman Upper Body Lean (10s cycle: intense coding, lean back to sip, lean back in) */
       @keyframes bodyLean {
         0%, 10% { transform: rotate(4deg); }
         25%, 52% { transform: rotate(8deg); }
@@ -239,7 +239,7 @@
       .zsh-p2o2 { animation: p2o2 14s linear infinite; }
       .zsh-p2o3 { animation: p2o3 14s linear infinite; }
       .zsh-p3 { animation: prompt3Show 14s linear infinite; }
-    </style>
+    ]]></style>
   </defs>
 
   <!-- Main Terminal Card (No outer green border) -->
